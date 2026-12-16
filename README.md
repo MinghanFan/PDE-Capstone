@@ -1,6 +1,7 @@
 # From Brief Stimuli to Persistent Neural Waves
 
-Minghan Fan and Floyd Liu · MATH 474 · Macalester College
+Minghan Fan and Floyd Liu 
+MATH 474
 
 We use the FitzHugh–Nagumo reaction–diffusion model to study how neural waves
 spread after a brief current is switched off.
